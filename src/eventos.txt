@@ -1,0 +1,217 @@
+0101|0101|Año Nuevo|AR CL CO DO GT HN MX NI PE SV|F|0|Feriado que abre el año en toda la región.|Consumo de alimentos, bebidas y hogar.|
+0102|0102|Descuentos de enero|DO GT HN PA PE SV|E|0|Arranque de las rebajas después de la temporada navideña.|Liquidar inventario navideño y sostener el tráfico.|
+0104|0104|Día de Reyes|DO|F|0|Los Reyes Magos llevan regalos a los niños. El feriado del 6 de enero pasa al lunes.|Juguetes, regalos y artículos infantiles.|
+0106|0106|Reyes Magos|MX|C|0|Los niños reciben regalos y las familias parten la rosca. Concanaco proyectó 26,136 mdp en 2026, 8% más.|Juguetes y rosca.|
+0107|0107|Regreso a clases y cuesta de enero|MX|T|0|Vuelta a clases tras las fiestas, con el gasto familiar más ajustado.|Útiles y despensa.|
+0111|0111|Día de Reyes|CO|F|0|Celebración de los Reyes Magos. El feriado del 6 de enero pasa al lunes.|Juguetes, regalos y artículos infantiles.|
+0111|0111|Regreso a clases, colegios privados|GT|T|1|Inicio del ciclo escolar en el sector privado.|Útiles, uniformes, calzado y mochilas. La compra se concentra en las semanas previas.|Publicada en el calendario 2027 del Mineduc.
+0118|0118|Regreso a clases, colegios privados|SV|T|1|Inicio del año escolar en colegios privados.|Útiles, uniformes, calzado y mochilas. La compra se concentra en las semanas previas.|Anunciada para el calendario privado 2027.
+0118|0118|Natalicio de Rubén Darío|NI|F|0|Honra al poeta nicaragüense. Es feriado nacional desde 2026.|Día de descanso: ocio, comida y contenido cultural.|
+0121|0121|Nuestra Señora de la Altagracia|DO|F|0|Feriado religioso dedicado a la protectora del pueblo dominicano.|Viajes internos, alimentos y consumo familiar.|
+0125|0125|Natalicio de Juan Pablo Duarte|DO|F|0|Honra al padre de la patria. El feriado del 26 de enero pasa al lunes.|Fin de semana largo y campañas patrias.|
+0125|0125|Día de la Mujer Hondureña|HN|C|0|Reconoce a las mujeres hondureñas y la conquista de su derecho al voto.|Regalos y promociones.|
+0125|0125|Regreso a clases|CO|T|1|Inicio de clases del calendario A en colegios públicos.|Útiles, uniformes y tecnología. La compra arranca desde diciembre.|Calendarios 2027 de Bogotá y Cali; cada secretaría define el suyo.
+0125|0125|Regreso a clases, sector público|SV|T|1|Inicio del año escolar en centros públicos.|Útiles, calzado y mochilas. La compra se concentra en las semanas previas.|Anunciada por el Ministerio de Educación.
+0125|0125|Regreso a clases|NI|T|1|Inicio del curso escolar.|Útiles, uniformes y calzado. Cada zona puede entrar en fechas distintas.|Estimada: en 2026 inició el 26 de enero.
+0130|0202|Puente y Día de la Candelaria|MX|F|0|Fin de semana largo que se une a la Candelaria, el 2 de febrero. Concanaco proyectó 1,800 mdp en 2026, 20% más.|Tamales y bebidas.|
+0201|0201|Regreso a clases, sector público|GT|T|1|Inicio del ciclo escolar en el sector público.|Útiles, calzado y mochilas. La compra se concentra en enero.|Publicada en el calendario 2027 del Mineduc.
+0201|0201|Regreso a clases|HN|T|1|Inicio del año escolar en centros públicos.|Útiles, uniformes y calzado. Cada zona puede entrar en fechas distintas.|Estimada: en 2026 inició el 2 de febrero.
+0201|0228|Carnaval Dominicano|DO|T|0|Desfiles y comparsas durante todo el mes, sobre todo los domingos.|Vestuario, turismo y gastronomía.|
+0202|0202|Día Nacional de la Reconciliación y la Paz|NI|F|0|Feriado nacional desde 2026.|Día de descanso: ocio y consumo familiar.|
+0206|0206|Día del Pisco Sour|PE|C|0|Celebra el coctel nacional cada primer sábado de febrero.|Bebidas y gastronomía.|
+0206|0209|Carnavales|PA|F|0|Cuatro días de fiesta previos al Miércoles de Ceniza.|Vestuario, turismo y bebidas.|
+0208|0209|Carnaval|AR|F|0|Feriado de lunes y martes que forma un fin de semana de cuatro días.|Turismo y consumo.|
+0210|0326|Cuaresma|MX|T|0|Del Miércoles de Ceniza al Viernes Santo, con siete viernes de vigilia.|Pescado y mariscos.|
+0214|0214|San Valentín|AR CL DO GT HN MX NI PA PE SV|C|0|Día del amor y la amistad. En Guatemala es el Día del Cariño; en Argentina y Chile, el de los Enamorados.|Regalos, gastronomía y experiencias.|
+0214|0214|Super Bowl|MX|C|0|En 2027 cae el mismo domingo que San Valentín. La proyección de 2026 fue de 56,000 mdp.|Botana y bebidas el 14; los regalos de San Valentín, hasta el 13.|
+0221|0221|Conmemoración de Augusto C. Sandino|NI|F|0|Recuerda al líder nicaragüense. Es feriado nacional desde 2026.|Día de descanso: ocio y consumo familiar.|
+0227|0227|Independencia Nacional|DO|F|0|Conmemora la independencia de 1844.|Campañas patrias e identidad nacional.|
+0228|0228|Elecciones generales|SV|F|0|Jornada electoral nacional.|Prever cambios en horarios y tráfico de tiendas.|
+0301|0301|Regreso a clases|AR|T|1|Inicio del ciclo lectivo en la mayoría de las provincias.|Útiles, uniformes y calzado. La compra se concentra en enero y febrero.|Calendarios provinciales 2027; algunas provincias inician en febrero.
+0303|0303|Regreso a clases|CL|T|1|Inicio del año escolar en todo el país.|Útiles, uniformes y calzado. La compra se concentra en febrero.|Publicada en el calendario escolar 2027 del Mineduc.
+0308|0308|Regreso a clases|PE|T|1|Inicio de clases en colegios públicos y privados.|Útiles, uniformes y calzado. La compra se concentra en febrero.|Anunciada por el Minedu.
+0308|0308|Día de la Mujer|DO GT HN PA PE SV|C|0|Fecha internacional por los derechos de las mujeres.|Regalos y promociones, con un mensaje respetuoso.|
+0308|0314|Hot Sale (Hot Week)|HN NI|E|1|Semana de ofertas que coincide con la primera quincena del mes.|Promociones en tienda y en línea.|Segunda semana de marzo; faltan los días exactos.
+0313|0315|Puente de Juárez|MX|F|0|Fin de semana de tres días por el natalicio de Benito Juárez.|Viajes y bebidas.|
+0315|0319|Hot Sale, primera edición|CO|E|1|Jornada nacional de descuentos en línea que organiza la CCCE.|Promociones en línea y captación de clientes nuevos.|Estimada: en 2026 fue del 16 al 20 de marzo.
+0319|0319|Día del Padre / San José|HN|C|0|Honduras celebra a los papás el día de San José.|Regalos y campañas familiares.|
+0321|0328|Semana Santa|DO GT HN PA PE SV|F|0|Semana de descanso y tradición religiosa. Los días santos van del jueves 25 al sábado 27.|Turismo, alimentos y bebidas.|
+0322|0322|San José|CO|F|0|El feriado del 19 de marzo pasa al lunes.|Fin de semana largo que abre la Semana Santa.|
+0322|0402|Semana Santa y vacaciones|MX|F|0|Dos semanas de vacaciones. El Domingo de Pascua es el 28 de marzo.|Artículos de playa y bebidas.|
+0324|0324|Día de la Memoria|AR|F|0|Recuerda a las víctimas de la última dictadura militar.|Feriado nacional: conviene una comunicación sobria.|
+0325|0326|Semana Santa|AR NI|F|0|Jueves y viernes santos. En Argentina, el jueves es día no laborable.|Turismo y gastronomía.|
+0325|0328|Semana Santa|CO|F|0|De Jueves Santo a Domingo de Resurrección.|Turismo, supermercados y alimentos.|
+0325|0430|Pago de utilidades|PE|P|1|Las empresas reparten parte de sus ganancias entre los trabajadores.|Mayor poder de compra: tecnología, hogar y viajes.|Estimada con el cronograma tributario de 2026.
+0326|0327|Semana Santa|CL|F|0|Los feriados chilenos son viernes y sábado santo.|Turismo y alimentos.|
+0329|0329|Día del Joven Combatiente|CL|F|0|Conmemoración; no es feriado.|Prever horarios y operación de tiendas.|
+0401|0530|Reparto de utilidades (PTU)|MX|P|1|Las empresas reparten parte de sus ganancias entre los trabajadores.|Mayor poder de compra: tecnología, hogar y viajes.|El límite para empresas es el 30 de mayo; para patrones personas físicas, el 29 de junio.
+0402|0402|Día del Veterano y de los Caídos en Malvinas|AR|F|0|Honra a los caídos y veteranos de la guerra de 1982.|Feriado nacional: conviene una comunicación sobria.|
+0414|0414|Día de las Américas|HN|F|0|Celebra la unión entre los países del continente.|Contenido cívico y escolar.|
+0415|0415|Décimo, primera partida|PA|P|0|Primer pago del decimotercer mes de salario.|Mayor poder de compra: buen momento para promociones.|
+0419|0422|Cyber Wow de abril|PE|E|1|Primera edición del año del evento de ofertas en línea de IAB Perú.|Promociones en línea.|Estimada: en 2026 fue del 20 al 23 de abril.
+0423|0423|Día del Libro|GT|C|0|Fecha internacional para promover la lectura.|Librería, papelería y artículos escolares.|
+0424|0424|Día del Niño|CO|C|0|Se celebra el último sábado de abril.|Juguetes, moda infantil y entretenimiento.|
+0426|0426|Día de las Secretarias|DO|C|0|Reconoce el trabajo secretarial en las empresas.|Regalos corporativos, flores y restaurantes.|
+0430|0430|Día del Niño|MX|C|0|Fecha fija cada 30 de abril.|Juguetes, moda infantil y entretenimiento.|
+0501|0501|Día del Trabajo|AR CL CO DO GT HN MX NI PE SV|F|0|Feriado por los derechos de los trabajadores. En 2027 cae en sábado.|Promociones de fin de semana y consumo en casa.|
+0503|0503|Día de la Cruz|SV|C|0|Tradición de adornar una cruz con frutas y papel de colores.|Flores, frutas y decoración.|
+0509|0509|Día de la Madre|CL CO HN PE|C|0|Segundo domingo de mayo. Una de las fechas de regalo más fuertes del año.|Regalos, belleza, moda y restaurantes.|
+0510|0510|Día de la Madre|GT MX SV|C|0|Fecha fija cada 10 de mayo. Una de las fechas de regalo más fuertes del año.|Regalos, belleza, moda y restaurantes.|
+0510|0510|Ascensión del Señor|CO|F|0|Feriado religioso que se traslada al lunes.|Fin de semana largo junto al Día de la Madre.|
+0510|0512|Hot Sale|AR|E|1|Tres días de descuentos en línea que organiza la CACE.|Promociones en línea y cuotas.|Estimada: en 2026 fue del 11 al 13 de mayo.
+0515|0515|Día del Maestro|MX|C|0|Reconoce a los docentes mexicanos.|Regalos, papelería y restaurantes.|
+0521|0521|Glorias Navales|CL|F|0|Recuerda el combate naval de Iquique de 1879.|Feriado nacional: descanso y viajes cortos.|
+0524|0601|Hot Sale|MX|E|1|Nueve días de ofertas en línea que organiza la AMVO.|Promociones en línea y meses sin intereses.|Estimada: en 2026 fue del 25 de mayo al 2 de junio.
+0525|0525|Revolución de Mayo|AR|F|0|Recuerda el primer gobierno patrio de 1810.|Campañas patrias y comida tradicional.|
+0527|0527|Corpus Christi|DO|F|0|Feriado religioso que cae siempre en jueves.|Descanso y consumo familiar.|
+0528|0530|Mega Sale de mayo|GT|E|1|Fin de semana de descuentos en comercios.|Promociones de quincena.|Días por confirmar.
+0530|0530|Día de la Madre|DO NI|C|0|Último domingo de mayo en Rep. Dominicana; fecha fija en Nicaragua.|Regalos, belleza, moda y restaurantes.|
+0531|0531|Corpus Christi|CO|F|0|Feriado religioso que se traslada al lunes.|Fin de semana largo: viajes y consumo.|
+0531|0602|CyberDay|CL|E|1|Tres días de ofertas en línea que organiza la Cámara de Comercio de Santiago.|Promociones en línea.|Estimada: en 2026 fue del 1 al 3 de junio.
+0531|0604|Receso escolar, primer trimestre|PA|T|1|Semana libre para estudiantes al cierre del primer trimestre.|Turismo y entretenimiento familiar.|Publicada en el calendario 2027 del Meduca.
+0601|0601|Día del Niño|NI|C|0|Fecha fija cada 1 de junio.|Juguetes, moda infantil y entretenimiento.|
+0601|0630|Temporada de graduaciones|HN|T|1|Cierre de ciclo en colegios bilingües.|Moda, regalos y celebraciones.|Sin fecha única: cada colegio define la suya.
+0601|0630|Pago del decimocuarto mes|HN|P|0|Salario adicional que se paga durante junio.|Mayor poder de compra.|
+0606|0606|Elecciones federales|MX|F|0|Jornada electoral nacional. Es día de descanso obligatorio.|Prever cambios en horarios y tráfico de tiendas.|
+0607|0607|Día de la Bandera y Batalla de Arica|PE|F|0|Honra la bandera y a los héroes de Arica de 1880.|Campañas patrias.|
+0607|0607|Sagrado Corazón de Jesús|CO|F|0|Feriado religioso que se traslada al lunes.|Fin de semana largo: viajes y consumo.|
+0615|0630|Prima de mitad de año|CO|P|1|Medio salario adicional para los trabajadores formales.|Mayor poder de compra.|El límite legal es el 30 de junio.
+0615|0630|Aguinaldo, primera cuota|AR|P|1|Primera mitad del sueldo anual complementario.|Mayor poder de compra.|El límite legal es el 30 de junio.
+0615|0629|Graduaciones|DO|T|1|Actos de fin de año escolar.|Moda, regalos y celebraciones.|Estimada con el cierre del año escolar, el 29 de junio.
+0617|0617|Día del Padre|GT SV|C|0|Fecha fija cada 17 de junio.|Regalos, tecnología, moda y restaurantes.|
+0620|0620|Día del Padre|AR CL CO MX PA PE|C|0|Tercer domingo de junio.|Regalos, tecnología, moda y restaurantes.|
+0620|0620|Día de la Bandera|AR|F|0|Recuerda a Manuel Belgrano, creador de la bandera.|Celebración patria que coincide con el Día del Padre.|
+0620|0620|Descuentos de junio|GT PE|E|1|Rebajas de mitad de año.|Liquidar temporada y aprovechar pagos de junio.|Día por confirmar.
+0621|0621|Paso a la Inmortalidad del Gral. Güemes|AR|F|0|Honra al héroe de la independencia. El feriado del 17 de junio pasa al lunes.|Fin de semana largo: turismo y consumo.|
+0621|0621|Día Nacional de los Pueblos Indígenas|CL|F|0|Feriado que coincide con el solsticio de invierno.|Fin de semana largo y productos con identidad local.|
+0623|0623|Día del Padre|NI|C|0|Fecha fija cada 23 de junio.|Regalos y celebraciones.|
+0624|0624|Inti Raymi y Día del Campesino|PE|F|0|Fiesta del Sol en Cusco y homenaje a la gente del campo.|Turismo y gastronomía regional.|
+0625|0701|Vacaciones de medio año|GT|T|1|Receso escolar para los sectores público y privado.|Turismo y entretenimiento familiar.|Reportada en el calendario 2027 del Mineduc.
+0627|0627|Elecciones generales|GT|F|0|Jornada electoral nacional.|Prever cambios en horarios y tráfico de tiendas.|
+0627|0627|Descuentos de junio|HN PA SV|E|1|Rebajas de mitad de año.|Liquidar temporada y aprovechar pagos de junio.|Día por confirmar.
+0627|0627|Día Internacional de San Pedro Sula|HN|C|0|Celebración dentro de la Feria Juniana de San Pedro Sula.|Consumo local y turismo.|
+0628|0628|Día del Ejército|GT|F|0|La conmemoración es el 30 de junio; el asueto pasa al lunes.|Fin de semana largo: viajes y consumo.|
+0628|0628|San Pedro y San Pablo|CL|F|0|El feriado del 29 de junio pasa al lunes.|Fin de semana largo: viajes y consumo.|
+0629|0629|San Pedro y San Pablo|PE|F|0|Feriado religioso ligado a los pescadores.|Descanso y gastronomía.|
+0701|0731|Temporada de vacaciones|SV|T|1|Vacaciones de colegios con calendario internacional.|Turismo y entretenimiento.|Sin fecha oficial: se toma todo julio.
+0705|0705|San Pedro y San Pablo|CO|F|0|El feriado del 29 de junio pasa al lunes.|Fin de semana largo: viajes y consumo.|
+0705|0707|Cyber Days|PE|E|1|Ofertas en línea que organiza la Cámara de Comercio de Lima.|Promociones en línea previas a Fiestas Patrias.|Estimada: en 2026 fue del 6 al 8 de julio.
+0709|0709|Día de la Independencia|AR|F|0|Recuerda la declaración de independencia de 1816.|Campañas patrias y vacaciones de invierno.|
+0709|0709|Fin de clases|MX|T|0|Último día del ciclo escolar 2026-2027 en educación básica.|Moda, regalos y celebraciones.|
+0712|0712|Virgen de Chiquinquirá|CO|F|0|Feriado nuevo, creado por ley en 2026. Se traslada al lunes.|Fin de semana largo: viajes y consumo.|
+0712|0715|Cyber Wow de julio|PE|E|1|Segunda edición del año, previa a Fiestas Patrias.|Tecnología, hogar, moda y viajes en línea.|Estimada: en 2026 fue del 13 al 16 de julio.
+0712|0716|Receso escolar de medio año|HN|T|1|Semana libre para estudiantes.|Turismo y entretenimiento familiar.|Estimada: en 2026 fue del 13 al 17 de julio.
+0712|0829|Vacaciones de verano|MX|T|1|Receso entre ciclos escolares.|Turismo, entretenimiento y, hacia agosto, compra escolar.|El cierre depende del calendario 2027-2028 de la SEP, aún sin publicar.
+0715|0715|Pago del Bono 14|GT|P|0|Salario adicional de mitad de año.|Mayor poder de compra.|
+0715|0715|Gratificación de julio|PE|P|1|Sueldo adicional por Fiestas Patrias.|Mayor poder de compra.|Día por validar.
+0715|0731|Back to School|SV|T|1|Compra escolar de colegios con calendario internacional.|Útiles, uniformes y tecnología.|Estimada: quincena previa al inicio de ese ciclo.
+0716|0716|Virgen del Carmen|CL|F|0|Feriado religioso de la patrona de Chile.|Fin de semana largo: descanso y viajes.|
+0719|0719|Día de la Revolución|NI|F|0|Conmemora la revolución de 1979.|Feriado nacional: descanso y consumo familiar.|
+0720|0720|Día de la Independencia|CO|F|0|Recuerda el grito de independencia de 1810.|Decoración, moda y gastronomía con orgullo nacional.|
+0720|0720|Día del Amigo|AR|C|0|Reuniones entre amigos en todo el país. Merece campaña propia.|Bebidas, gastronomía, regalos y experiencias.|
+0723|0723|Día de la Fuerza Aérea|PE|F|0|Honra al aviador José Quiñones.|Feriado nacional: antesala de Fiestas Patrias.|
+0725|0725|Día del Padre|DO|C|0|Último domingo de julio.|Regalos, tecnología, moda y restaurantes.|
+0728|0729|Fiestas Patrias|PE|F|0|Celebración de la independencia de 1821.|Alto consumo: tecnología, hogar, turismo y gastronomía.|
+0801|0801|Inicio de las fiestas de Santo Domingo|NI|F|0|Arrancan las fiestas patronales de Managua.|Consumo local y turismo.|
+0801|0807|Fiestas Agostinas|SV|F|0|Fiestas patronales de San Salvador. Los feriados son el 5 y el 6.|Temporada comercial y turismo.|
+0801|0815|Temporada de liquidación|DO|E|1|Rebajas de cierre de verano.|Liquidar inventario de temporada.|Fechas por confirmar.
+0801|0815|Regreso a clases|DO|T|1|Ventana de compra previa al inicio del año escolar.|Útiles, uniformes, calzado y mochilas.|En 2026 las clases iniciaron el 24 de agosto.
+0801|0815|Back to School, escuelas privadas|HN|T|1|Compra escolar de colegios con calendario internacional.|Útiles, uniformes y tecnología.|Estimada: primera quincena de agosto.
+0806|0806|Batalla de Junín|PE|F|0|Recuerda la victoria independentista de 1824.|Feriado nacional: descanso y viajes.|
+0807|0807|Batalla de Boyacá|CO|F|0|Recuerda la batalla que selló la independencia en 1819.|Celebraciones patrias.|
+0808|0808|Día del Niño|CL|C|1|Segundo domingo de agosto.|Juguetes, moda infantil y entretenimiento.|Los gremios comerciales fijan la fecha.
+0810|0810|Celebración de Santo Domingo|NI|F|0|Cierre de las fiestas patronales de Managua.|Consumo local y turismo.|
+0813|0813|Día del Maíz|GT|C|0|Reconoce el maíz como patrimonio cultural del país.|Gastronomía y tradiciones.|
+0815|0815|Virgen de la Asunción|CL GT|F|0|Feriado religioso. En Guatemala aplica solo en la capital.|Descanso y consumo familiar.|
+0815|0815|Día del Niño|AR PE|C|0|Tercer domingo de agosto.|Juguetes, moda infantil y entretenimiento.|
+0815|0815|Décimo, segunda partida|PA|P|0|Segundo pago del decimotercer mes de salario.|Mayor poder de compra.|
+0816|0816|Paso a la Inmortalidad de San Martín|AR|F|0|Honra al libertador. El feriado del 17 de agosto pasa al lunes.|Fin de semana largo junto al Día del Niño.|
+0816|0816|Día de la Restauración|DO|F|0|Recuerda el inicio de la guerra de Restauración de 1863.|Celebración patria.|
+0816|0816|Asunción de la Virgen|CO|F|0|El feriado del 15 de agosto pasa al lunes.|Fin de semana largo: viajes y consumo.|
+0822|0822|Segunda vuelta electoral|GT|F|0|Balotaje presidencial, si ningún candidato gana en primera vuelta.|Prever cambios en horarios y tráfico de tiendas.|
+0828|0828|Día del Abuelo|MX|C|0|Fecha fija cada 28 de agosto.|Regalos y restaurantes.|
+0830|0830|Santa Rosa de Lima|PE|F|0|Feriado religioso de la patrona de Lima.|Descanso y consumo familiar.|
+0830|0903|Receso escolar, segundo trimestre|PA|T|1|Semana libre para estudiantes al cierre del segundo trimestre.|Turismo y entretenimiento familiar.|Publicada en el calendario 2027 del Meduca.
+0830|0830|Regreso a clases|MX|T|1|Inicio del ciclo escolar 2027-2028.|Útiles, uniformes, calzado y mochilas. La compra se concentra en julio y agosto.|Estimada: en 2026 inició el 31 de agosto.
+0901|0916|Aguinaldo de Fiestas Patrias|CL|P|1|Bono de septiembre para pensionados y sector público; muchas empresas también lo dan.|Mayor poder de compra: alimentos, bebidas y vestuario.|Estimada: en 2026 el sector público pagó el 16 de septiembre.
+0910|0910|Día del Niño|HN|C|0|Fecha fija cada 10 de septiembre.|Juguetes, moda infantil y entretenimiento.|
+0914|0915|Independencia|NI|F|0|Batalla de San Jacinto el 14 e independencia el 15.|Campañas patrias.|
+0914|0915|Shopping Day Multiplaza|SV|E|1|Dos días de descuentos en el centro comercial.|Promociones en centro comercial.|Estimada: una edición anterior fue el 14 y 15 de septiembre.
+0915|0915|Día de la Independencia|GT HN SV|F|0|Centroamérica celebra su independencia de 1821.|Decoración, moda, alimentos y reuniones familiares.|
+0915|0916|Fiestas Patrias|MX|F|0|Noche del Grito el 15 y Día de la Independencia el 16, que es feriado.|Alimentos, bebidas, decoración y restaurantes.|
+0917|0917|Feriado adicional de Fiestas Patrias|CL|F|0|Se suma porque el 18 y 19 caen en fin de semana.|Fin de semana largo de alto consumo.|
+0917|0917|Día del Maestro|HN|C|0|Reconoce a los docentes hondureños.|Regalos y papelería.|
+0918|0918|Independencia Nacional (Fiestas Patrias)|CL|F|0|La celebración más importante del año en Chile.|Alto consumo: carnes, bebidas, vestuario y decoración.|
+0918|0918|Amor y Amistad|CO|C|0|Tercer sábado de septiembre. Es el San Valentín colombiano.|Regalos, gastronomía y experiencias.|
+0919|0919|Glorias del Ejército (Fiestas Patrias)|CL|F|0|Segundo día de Fiestas Patrias.|Reuniones familiares y gastronomía.|
+0921|0921|Día de la Primavera y del Estudiante|AR|C|0|Los jóvenes celebran al aire libre el cambio de estación.|Moda, bebidas y salidas.|
+0924|0924|Virgen de las Mercedes|DO|F|0|Feriado religioso de la patrona del país.|Descanso y consumo familiar.|
+0925|0926|Shopping Days (Día del Shopping)|PE|E|1|Descuentos en centros comerciales de todo el país.|Promociones en tienda física.|Estimada: en 2026 fue el 26 y 27 de septiembre.
+0929|0929|Día del Niño|DO|C|1|Día Nacional de los Derechos de la Niñez.|Juguetes, moda infantil y entretenimiento.|Fecha oficial por decreto; algunos comercios la celebran en julio.
+1001|1001|Día del Niño|GT SV|C|0|Fecha fija cada 1 de octubre.|Juguetes, moda infantil y entretenimiento.|
+1001|1003|Black Weekend de octubre|PA|E|1|Fin de semana de descuentos en comercios.|Promociones de quincena.|Días por confirmar.
+1002|1003|Rosh Hashaná|PA|F|0|Año nuevo judío.|Prever horarios y tráfico de tiendas.|
+1003|1003|Natalicio de Francisco Morazán|HN|F|0|Honra al prócer centroamericano. El descanso pasa a la Semana Morazánica.|Celebración cívica.|
+1004|1006|CyberMonday|CL|E|1|Tres días de ofertas en línea que organiza la Cámara de Comercio de Santiago.|Promociones en línea.|Estimada: en 2026 fue del 5 al 7 de octubre.
+1006|1009|Semana Morazánica|HN|F|1|Agrupa los feriados del 3, 12 y 21 de octubre.|Turismo y consumo.|Rango probable; falta el anuncio oficial.
+1008|1008|Combate de Angamos|PE|F|0|Honra a Miguel Grau y a la Marina.|Fin de semana largo: viajes y consumo.|
+1011|1011|Yom Kipur|PA|F|0|Día del perdón en el calendario judío.|Prever horarios y tráfico de tiendas.|
+1011|1011|Diversidad Cultural|AR|F|0|El feriado del 12 de octubre pasa al lunes.|Fin de semana largo: turismo y consumo.|
+1011|1011|Encuentro de Dos Mundos|CL|F|0|El feriado del 12 de octubre pasa al lunes.|Fin de semana largo: viajes y consumo.|
+1011|1014|Mega Sale de octubre|GT|E|1|Días de descuentos en comercios.|Promociones previas a fin de año.|Días por confirmar.
+1011|1015|Semana de receso|SV|T|1|Pausa escolar de colegios con calendario internacional.|Turismo y entretenimiento familiar.|Estimada: no hay fecha oficial.
+1012|1012|Día de la Raza|HN|F|0|Fecha cívica. El descanso pasa a la Semana Morazánica.|Celebración cívica.|
+1015|1022|Hot Sale, segunda edición|CO|E|1|Jornada nacional de descuentos en línea que organiza la CCCE.|Promociones en línea previas a Black Friday.|Estimada: en 2026 fue del 16 al 23 de octubre.
+1015|1031|Temporada de graduaciones|GT|T|1|Cierre del ciclo escolar.|Moda, regalos y celebraciones.|Estimada con el cierre de clases de 2027.
+1017|1017|Día de la Madre|AR|C|0|Tercer domingo de octubre. Una de las fechas de regalo más fuertes del año.|Regalos, belleza, moda y restaurantes.|
+1018|1018|Día de la Raza|CO|F|0|El feriado del 12 de octubre pasa al lunes.|Fin de semana largo: viajes y consumo.|
+1018|1022|CyberDays|GT|E|1|Ofertas en línea que organiza la Cámara de Comercio de Guatemala.|Promociones en línea.|Estimada: en 2026 fue del 19 al 23 de octubre.
+1018|1022|Semana de receso|GT|T|1|Pausa escolar de colegios con calendario internacional.|Turismo y entretenimiento familiar.|Estimada: semana del feriado del 20 de octubre.
+1019|1019|Lucha contra el cáncer|HN|C|0|Jornada de concientización sobre el cáncer de mama.|Campañas de causa.|
+1020|1020|Revolución de 1944|GT|F|0|Recuerda el inicio de la primavera democrática.|Feriado nacional: descanso y consumo familiar.|
+1021|1021|Día de las Fuerzas Armadas|HN|F|0|Fecha cívica. El descanso pasa a la Semana Morazánica.|Celebración nacional.|
+1031|1031|Día de la Canción Criolla|PE|C|0|Homenaje a la música criolla peruana.|Gastronomía y entretenimiento.|
+1031|1031|Halloween|MX PE|C|0|Noche de disfraces y dulces.|Disfraces, dulces y decoración.|
+1031|1031|Día de las Iglesias Evangélicas y Protestantes|CL|F|0|Feriado religioso.|Fin de semana largo junto a Todos los Santos.|
+1101|1101|Todos los Santos|CL CO GT PE|F|0|Familias visitan y recuerdan a sus difuntos.|Flores, gastronomía tradicional y viajes.|
+1101|1103|CyberMonday|AR|E|1|Tres días de ofertas en línea que organiza la CACE.|Promociones en línea y cuotas.|Estimada: en 2026 fue del 2 al 4 de noviembre.
+1101|1104|Cyber Wow de noviembre|PE|E|1|Tercera edición del año del evento de IAB Perú.|Promociones en línea previas a Black Friday.|Estimada: en 2026 fue del 2 al 5 de noviembre.
+1101|1102|Día de Muertos|MX|F|0|Las familias recuerdan a sus difuntos con ofrendas. No es descanso obligatorio.|Flores, pan de muerto, dulces, disfraces y decoración.|
+1102|1102|Día de los Difuntos|SV|F|0|Familias visitan y adornan las tumbas.|Flores, alimentos y visitas familiares.|
+1103|1105|Fiestas Patrias|PA|F|0|Separación de Colombia, símbolos patrios y gesta de Colón.|Campañas patrias.|
+1106|1106|Día de la Constitución|DO|F|0|Recuerda la primera Constitución, de 1844. Cae en sábado y no se mueve.|Consumo de fin de semana.|
+1108|1108|Conmemoración de Carlos Fonseca|NI|F|0|Recuerda al fundador del FSLN. Es feriado nacional desde 2026.|Día de descanso: ocio y consumo familiar.|
+1110|1110|Fiestas Patrias, Grito de La Villa|PA|F|0|Recuerda el primer grito de independencia en Los Santos.|Campañas patrias.|
+1110|1110|Día de la Tradición|AR|C|0|Celebra la cultura gauchesca.|Gastronomía y productos locales.|
+1111|1114|Black Weekend de noviembre|PA|E|1|Fin de semana de descuentos previo a Black Friday.|Promociones de temporada alta.|Días por confirmar.
+1112|1116|El Buen Fin|MX|E|1|La campaña de descuentos más grande del año en México, en tienda y en línea.|Tecnología, hogar, moda y meses sin intereses.|Estimada con el puente de noviembre: en 2026 fue del 13 al 17.
+1113|1115|Puente de la Revolución|MX|F|0|El feriado del 20 de noviembre pasa al lunes 15.|Fin de semana largo: viajes y compras.|
+1115|1115|Independencia de Cartagena|CO|F|0|El feriado del 11 de noviembre pasa al lunes.|Fin de semana largo: viajes y consumo.|
+1120|1120|Soberanía Nacional|AR|F|1|Recuerda la batalla de la Vuelta de Obligado de 1845.|Feriado nacional: turismo y consumo.|Cae en sábado; falta definir si se traslada.
+1126|1126|Black Friday|AR CL CO DO GT HN MX NI PA PE SV|E|0|Viernes de grandes descuentos que abre la temporada navideña.|Promociones de temporada alta en tienda y en línea.|
+1128|1128|Fiestas Patrias, independencia de España|PA|F|0|Recuerda la independencia de 1821.|Campañas patrias.|
+1129|1129|Cyber Monday|DO GT HN MX PA PE SV|E|0|Lunes de ofertas en línea que cierra el fin de semana de Black Friday.|Promociones en línea.|
+1129|1203|Cyber Week de retailers|DO HN NI SV|E|1|Cada cadena lanza su propia campaña en línea.|Promociones en línea por cadena.|Estimada: semana de Cyber Monday; no hay fecha nacional.
+1201|1220|Prima de fin de año|CO|P|1|Medio salario adicional para los trabajadores formales.|Mayor poder de compra navideño.|El límite legal es el 20 de diciembre.
+1201|1215|Aguinaldo, primera parte|GT|P|1|Salario adicional de fin de año; el resto suele pagarse en enero.|Mayor poder de compra navideño.|El plazo legal es la primera quincena de diciembre.
+1201|1220|Pago del decimotercer mes|HN|P|0|Aguinaldo que se paga antes de Navidad.|Mayor poder de compra navideño.|
+1201|1210|Aguinaldo|NI|P|1|Decimotercer mes de salario.|Mayor poder de compra navideño.|El plazo legal son los primeros diez días de diciembre.
+1201|1220|Regalía pascual (doble sueldo)|DO|P|1|Salario adicional de fin de año.|Mayor poder de compra navideño.|El límite de pago es el 20 de diciembre.
+1201|1218|Aguinaldo, segunda cuota|AR|P|1|Segunda mitad del sueldo anual complementario.|Mayor poder de compra navideño.|El límite legal es el 18 de diciembre.
+1201|1223|Aguinaldo de Navidad|CL|P|1|Bono para pensionados y sector público; muchas empresas también lo dan.|Mayor poder de compra navideño.|Estimada: en 2026 se pagó antes del 24 de diciembre.
+1201|1219|Pago de aguinaldo|MX|P|1|Salario adicional de fin de año, de al menos 15 días.|Mayor poder de compra navideño.|La ley pide pagarlo antes del 20 de diciembre.
+1203|1203|Día de la Secretaria|CL|C|0|Reconoce el trabajo secretarial en las empresas.|Regalos corporativos.|
+1207|1207|Purísima|NI|C|0|Las familias rezan y reparten dulces en honor a la Virgen.|Dulces, tradiciones y decoración.|
+1208|1208|Inmaculada Concepción|AR CL CO NI PE|F|0|Feriado religioso que marca el inicio de la Navidad.|Navidad y decoración.|
+1208|1208|Día de la Madre|PA|C|0|Fecha fija y feriado nacional en Panamá.|Regalos, belleza, moda y restaurantes.|
+1209|1209|Batalla de Ayacucho|PE|F|0|Recuerda la batalla que selló la independencia en 1824.|Feriado nacional: descanso y compras navideñas.|
+1212|1220|Pago de aguinaldo|SV|P|1|Salario adicional de fin de año.|Mayor poder de compra navideño.|Fecha de pago por validar.
+1212|1212|Virgen de Guadalupe|MX|F|0|Peregrinaciones y reuniones en todo el país. No es descanso obligatorio.|Flores, alimentos y bebidas.|
+1213|1217|Graduaciones|PA|T|1|Balance final y actos de graduación.|Moda, regalos y celebraciones.|Publicada en el calendario 2027 del Meduca.
+1215|1215|Décimo, tercera partida|PA|P|0|Último pago del decimotercer mes de salario.|Mayor poder de compra navideño.|
+1215|1215|Gratificación de Navidad|PE|P|1|Sueldo adicional de fin de año.|Mayor poder de compra navideño.|Día por validar.
+1216|1224|Posadas|MX|T|0|Nueve días de reuniones previas a la Navidad.|Piñatas, dulces, ponche y alimentos para compartir.|
+1224|1224|Nochebuena|CO|F|0|Cena familiar y entrega de regalos.|Alto consumo y compras de último minuto.|
+1224|1225|Navidad|AR CL DO GT HN MX NI PE SV|F|0|Nochebuena y Navidad: la temporada de mayor consumo del año.|Regalos, alimentos y compras de último minuto.|
+1225|1225|Navidad|CO PA|F|0|La temporada de mayor consumo del año.|Regalos y celebraciones.|
+1231|1231|Fin de año|AR CL CO DO GT MX PE SV|F|0|Cena y festejos para despedir el año.|Alimentos, bebidas y celebraciones.|
