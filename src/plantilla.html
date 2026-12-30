@@ -35,7 +35,9 @@ h1 span{color:#2CAE79}
 
 /* Países */
 .paises{display:flex;flex-wrap:wrap;gap:.6rem}
-.paises button{padding:.5rem 1.05rem;border-radius:99rem;border:.1rem solid #D3E3DD;background:rgba(255,255,255,.7);color:#4A4E52;font-size:1.15rem;line-height:1.3;white-space:nowrap}
+.paises button{padding:.2rem 1.2rem .25rem;border-radius:1.1rem;text-align:center;border:.1rem solid #D3E3DD;background:rgba(255,255,255,.7);color:#4A4E52;font-size:1.15rem;line-height:1.3;white-space:nowrap}
+.paises small{display:block;font-size:.95rem;line-height:1.15;letter-spacing:.06rem;color:#5F6569}
+.paises button[aria-pressed=true] small{color:#E3F4EC}
 .paises button:hover:not(:disabled){border-color:#2CAE79}
 .paises button[aria-pressed=true]{background:#1F8A5E;border-color:#1F8A5E;color:#fff;font-weight:500}
 .paises button:disabled{cursor:default;border-style:dashed;color:#7B8286;background:none}
@@ -88,14 +90,14 @@ button.mes:hover{color:#2CAE79}
 .dot.prob{background:#fff}.dot.soft{background:#BFE3DB}
 
 /* Mes completo */
-.full{height:100%;display:flex;flex-direction:column;gap:1rem}
-.full>.card{flex:1;min-height:0;display:flex;flex-direction:column;padding:1.2rem 1.6rem 1rem}
+.full{height:100%;display:flex;flex-direction:column;gap:.7rem}
+.full>.card{flex:1;min-height:0;display:flex;flex-direction:column;padding:.8rem 1.6rem .5rem}
 .full .head{justify-content:flex-start;gap:1.2rem;margin-bottom:.4rem}
 .full .mes{font-size:2rem;line-height:1.2}
 .w{display:grid;grid-template-columns:3.6rem repeat(7,minmax(0,1fr))}
 .full .dow{height:1.9rem;text-align:left;font-size:1.05rem;display:grid;grid-template-columns:3.6rem repeat(7,minmax(0,1fr))}
 .full .dow span+span{padding-left:.8rem}
-.week{flex:1;min-height:0;border-bottom:.1rem solid #EAF0EE;grid-template-rows:2rem repeat(var(--l),1.68rem) 1fr;row-gap:.17rem;position:relative}
+.week{flex:1;min-height:0;border-bottom:.1rem solid #EAF0EE;grid-template-rows:2rem repeat(var(--l),1.68rem) 1fr;row-gap:.12rem;position:relative}
 .week:last-child{border-bottom:0}
 .week>i{grid-area:1/1;font-style:normal;font-size:1.05rem;font-weight:700;color:#1F8A5E;padding-top:.5rem}
 .cell{grid-row:1/-1;border-left:.1rem solid #EAF0EE}
@@ -112,9 +114,10 @@ button.mes:hover{color:#2CAE79}
 .bar.prob:hover{background:#EFF7F4}
 .bar.dos{white-space:normal;line-height:1.35rem;display:flex;align-items:center}
 .bar.dos>span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
-.strip{display:flex;flex-wrap:wrap;gap:.5rem .6rem;align-items:center;font-size:1.05rem}
+.strip{display:flex;flex-wrap:wrap;gap:.4rem .6rem;align-items:center;font-size:1.05rem}
 .strip>span{color:#5F6569;margin-right:.4rem}
-.strip button{padding:.35rem .9rem;border-radius:.6rem;background:rgba(112,194,181,.2);color:#1D5F50;white-space:nowrap}
+.strip>span small{display:block;font-size:.95rem}
+.strip button{padding:.2rem .9rem;border-radius:.6rem;background:rgba(112,194,181,.2);color:#1D5F50;white-space:nowrap}
 .strip button:hover{background:rgba(112,194,181,.36)}
 .strip b{font-weight:700}
 .strip button.prob{outline:.1rem dashed #6DB79C;outline-offset:-.1rem}
@@ -165,7 +168,8 @@ button.mes:hover{color:#2CAE79}
   .per:has([data-m]) button{padding:.7rem 0}
   .per:has(.hint),.hint{display:none}
   .paises{gap:.8rem}
-  .paises button{font-size:1.35rem;padding:.8rem 1.3rem}
+  .paises button{font-size:1.35rem;padding:.6rem 1.3rem}
+  .paises small{font-size:1.1rem}
   .ley{flex-wrap:wrap;gap:.8rem 1.6rem;font-size:1.2rem}
   .ley span{gap:.6rem}
   .marca{justify-content:space-between;margin-top:.8rem;font-size:1.5rem}
@@ -214,7 +218,7 @@ button.mes:hover{color:#2CAE79}
     <div class="ley">
       <span><i class="solid"></i>Fecha clave</span>
       <span><i class="prob"></i>Fecha sujeta a cambios</span>
-      <span><i class="soft"></i>Temporada o pago</span>
+      <span><i class="soft"></i>Temporada o ingreso extra</span>
     </div>
     <a class="marca" href="https://www.getin.mx" target="_blank" rel="noopener">www.getin.mx <img src="{{LOGO}}" alt="Getin"></a>
   </footer>
@@ -225,7 +229,7 @@ button.mes:hover{color:#2CAE79}
   EVENTOS. Una línea por evento, con 9 campos separados por |
   inicio (MMDD) | fin (MMDD) | nombre | países | tipo | sujeta a cambios (0 o 1) | qué es | uso en retail | sustento de la fecha
   Países: AR CL CO DO GT HN MX NI PA PE SV
-  Tipos:  F feriado o fecha cívica, C fecha comercial, E e-commerce y descuentos, P pagos e ingresos, T temporada
+  Tipos:  F feriado o fecha cívica, C fecha comercial, E e-commerce y descuentos, P ingreso extra para la gente, T temporada
   México se activa solo al agregar la primera línea con MX.
 -->
 <script type="text/plain" id="eventos">
@@ -236,8 +240,9 @@ button.mes:hover{color:#2CAE79}
 (function(){
 'use strict';
 var PAISES={AR:'Argentina',CL:'Chile',CO:'Colombia',SV:'El Salvador',GT:'Guatemala',HN:'Honduras',MX:'México',NI:'Nicaragua',PA:'Panamá',PE:'Perú',DO:'Rep. Dominicana'};
+var ABR={AR:'ARG',CL:'CHI',CO:'COL',SV:'SLV',GT:'GUA',HN:'HON',MX:'MEX',NI:'NIC',PA:'PAN',PE:'PER',DO:'DOM'};   // lo que se ve en pantalla
 var ORDEN=Object.keys(PAISES);
-var TIPOS={F:'Feriado o fecha cívica',C:'Fecha comercial',E:'E-commerce y descuentos',P:'Pagos e ingresos',T:'Temporada'};
+var TIPOS={F:'Feriado o fecha cívica',C:'Fecha comercial',E:'E-commerce y descuentos',P:'Ingreso extra para la gente',T:'Temporada'};
 var MESES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 var DIAS=['lunes','martes','miércoles','jueves','viernes','sábado','domingo'];
 var SEMANAS=[4,5,4,4,5,4,4,5,4,4,5,4];            // calendario retail, semana 1 = 4 de enero
@@ -275,7 +280,7 @@ function larga(a,b){var x=fecha(a),y=fecha(b),mx=MESES[x.getUTCMonth()],my=MESES
   if(a===b)return cap(DIAS[a%7])+' '+x.getUTCDate()+' de '+mx;
   return mx===my?x.getUTCDate()+'–'+y.getUTCDate()+' de '+my:x.getUTCDate()+' de '+mx+' – '+y.getUTCDate()+' de '+my}
 function rangoMes(m){var a=INI[m]*7;return corta(a,a+6).split('–')[0].replace(/ .*/,'')+' '+MESES[fecha(a).getUTCMonth()].slice(0,3)+' – '+corta(a+SEMANAS[m]*7-1,a+SEMANAS[m]*7-1)}
-function codigos(e){var p=pais(e);if(sel().length===1)return'';return p.length>3?p.length+' países':p.join(' ')}
+function codigos(e){var p=pais(e);if(sel().length===1)return'';return p.length>2?p.length+' países':p.map(function(x){return ABR[x]}).join(' ')}
 
 /* ---------- Mes compacto ---------- */
 function mini(m,lista){
@@ -318,8 +323,12 @@ function completo(m){
       for(j=i0;j<=i1;j++)occ[l*7+j]=1;
       puestos.push({e:e,l:l,i0:i0,i1:i1});
     });
-    puestos.forEach(function(p){
-      var e=p.e,c=codigos(e),dos=p.i0===p.i1&&(e.nombre+c).length>19&&p.l+1<lanes&&!occ[(p.l+1)*7+p.i0];   // nombre largo: usa la línea libre de abajo
+    puestos.sort(function(x,y){return x.l-y.l}).forEach(function(p){   // si un nombre largo de un día no cabe, baja una línea el evento de abajo
+      if(p.i0!==p.i1||(p.e.nombre+codigos(p.e)).length<=19)return;
+      var b1=(p.l+1)*7+p.i0,b2=b1+7;
+      if(p.l+2<lanes&&occ[b1]&&!occ[b2])puestos.forEach(function(q){if(q.l===p.l+1&&q.i0===p.i0&&q.i1===p.i0&&occ[b1]){q.l++;occ[b1]=0;occ[b2]=1}});
+    });
+    puestos.forEach(function(p){      var e=p.e,c=codigos(e),dos=p.i0===p.i1&&(e.nombre+c).length>19&&p.l+1<lanes&&!occ[(p.l+1)*7+p.i0];   // nombre largo: usa la línea libre de abajo
       if(dos)occ[(p.l+1)*7+p.i0]=1;
       bars+='<button class="bar'+(e.prob?' prob':'')+(dos?' dos':'')+'" data-e="'+e.k+'" style="grid-row:'+(p.l+2)+(dos?'/span 2':'')+';grid-column:'+(p.i0+2)+'/'+(p.i1+3)+'"><span>'+e.nombre+(c?' <small>'+c+'</small>':'')+'</span></button>';
     });
@@ -333,7 +342,7 @@ function completo(m){
   });
   h+='</section>';
   var x=ws[0]*7,y=(INI[m]+SEMANAS[m])*7-1,t=VIS.filter(function(e){return e.largo&&e.a<=y&&e.b>=x}).sort(function(p,q){return p.a-q.a||p.b-q.b});
-  if(t.length)h+='<div class="strip"><span>Temporadas y pagos</span>'+t.map(function(e){var c=codigos(e);return '<button'+(e.prob?' class="prob"':'')+' data-e="'+e.k+'"><b>'+corta(e.a,e.b)+'</b> '+e.nombre+(c?' · '+c:'')+'</button>'}).join('')+'</div>';
+  if(t.length)h+='<div class="strip"><span>Temporadas e ingresos extra'+(sel().length>1?'<small>Al final, el país abreviado</small>':'')+'</span>'+t.map(function(e){var c=codigos(e);return '<button'+(e.prob?' class="prob"':'')+' data-e="'+e.k+'"><b>'+corta(e.a,e.b)+'</b> '+e.nombre+(c?' · '+c:'')+'</button>'}).join('')+'</div>';
   return h+'</div>';
 }
 
@@ -345,8 +354,8 @@ function pintar(){
   $('periodo').innerHTML=est.vista==='a'?'<p class="hint">'+(window.matchMedia('(hover:hover)').matches?'Pasa el cursor por una fecha':'Toca una fecha')+' para ver el detalle</p>':
     est.vista==='q'?[0,1,2,3].map(function(q){return '<button data-q="'+q+'" aria-pressed="'+(q===est.q)+'">Q'+(q+1)+'</button>'}).join(''):
     MESES.map(function(n,m){return '<button data-m="'+m+'" aria-pressed="'+(m===est.m)+'" aria-label="'+n+'">'+cap(n.slice(0,3))+'</button>'}).join('');
-  $('paises').innerHTML='<button data-p="*" aria-pressed="'+!est.sel.length+'">Todos</button>'+ORDEN.map(function(p){
-    return CON[p]?'<button data-p="'+p+'" aria-pressed="'+(est.sel.indexOf(p)>=0)+'">'+PAISES[p]+'</button>':'<button disabled title="Fechas por agregar">'+PAISES[p]+'</button>'}).join('');
+  $('paises').innerHTML='<button data-p="*" aria-pressed="'+!est.sel.length+'">Todos<small>'+ACTIVOS.length+' países</small></button>'+ORDEN.map(function(p){
+    return CON[p]?'<button data-p="'+p+'" aria-pressed="'+(est.sel.indexOf(p)>=0)+'">'+PAISES[p]+'<small>'+ABR[p]+'</small></button>':'<button disabled title="Fechas por agregar">'+PAISES[p]+'</button>'}).join('');
   var h='';
   if(est.vista==='a'){h='<div class="anio">'+[0,1,2,3].map(function(q){return '<div class="q"><button class="qh" data-q="'+q+'" aria-label="Abrir Q'+(q+1)+'">Q'+(q+1)+'</button>'+[0,1,2].map(function(k){return mini(q*3+k)}).join('')+'</div>'}).join('')+'</div>'}
   else if(est.vista==='q'){h='<div class="tri">'+[0,1,2].map(function(k){return mini(est.q*3+k,vertical()?10:SEMANAS[est.q*3+k]>4||est.q*3+k===0?18:20)}).join('')+'</div>'}

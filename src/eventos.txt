@@ -41,13 +41,13 @@
 0324|0324|Día de la Memoria|AR|F|0|Recuerda a las víctimas de la última dictadura militar.|Feriado nacional: conviene una comunicación sobria.|
 0325|0326|Semana Santa|AR NI|F|0|Jueves y viernes santos. En Argentina, el jueves es día no laborable.|Turismo y gastronomía.|
 0325|0328|Semana Santa|CO|F|0|De Jueves Santo a Domingo de Resurrección.|Turismo, supermercados y alimentos.|
-0325|0430|Pago de utilidades|PE|P|1|Las empresas reparten parte de sus ganancias entre los trabajadores.|Mayor poder de compra: tecnología, hogar y viajes.|Estimada con el cronograma tributario de 2026.
+0325|0430|Ingreso extra: utilidades|PE|P|1|Los trabajadores reciben una parte de las ganancias de su empresa.|Los clientes tienen más dinero para gastar: tecnología, hogar y viajes.|Estimada con el cronograma tributario de 2026.
 0326|0327|Semana Santa|CL|F|0|Los feriados chilenos son viernes y sábado santo.|Turismo y alimentos.|
 0329|0329|Día del Joven Combatiente|CL|F|0|Conmemoración; no es feriado.|Prever horarios y operación de tiendas.|
-0401|0530|Reparto de utilidades (PTU)|MX|P|1|Las empresas reparten parte de sus ganancias entre los trabajadores.|Mayor poder de compra: tecnología, hogar y viajes.|El límite para empresas es el 30 de mayo; para patrones personas físicas, el 29 de junio.
+0401|0530|Ingreso extra: utilidades (PTU)|MX|P|1|Los trabajadores reciben una parte de las ganancias de su empresa.|Los clientes tienen más dinero para gastar: tecnología, hogar y viajes.|El límite para empresas es el 30 de mayo; para patrones personas físicas, el 29 de junio.
 0402|0402|Día del Veterano y de los Caídos en Malvinas|AR|F|0|Honra a los caídos y veteranos de la guerra de 1982.|Feriado nacional: conviene una comunicación sobria.|
 0414|0414|Día de las Américas|HN|F|0|Celebra la unión entre los países del continente.|Contenido cívico y escolar.|
-0415|0415|Décimo, primera partida|PA|P|0|Primer pago del decimotercer mes de salario.|Mayor poder de compra: buen momento para promociones.|
+0415|0415|Ingreso extra: décimo|PA|P|0|Los trabajadores reciben la primera de las tres partes de su decimotercer mes.|Los clientes tienen más dinero para gastar: buen momento para promociones.|
 0419|0422|Cyber Wow de abril|PE|E|1|Primera edición del año del evento de ofertas en línea de IAB Perú.|Promociones en línea.|Estimada: en 2026 fue del 20 al 23 de abril.
 0423|0423|Día del Libro|GT|C|0|Fecha internacional para promover la lectura.|Librería, papelería y artículos escolares.|
 0424|0424|Día del Niño|CO|C|0|Se celebra el último sábado de abril.|Juguetes, moda infantil y entretenimiento.|
@@ -71,12 +71,12 @@
 0531|0604|Receso escolar, primer trimestre|PA|T|1|Semana libre para estudiantes al cierre del primer trimestre.|Turismo y entretenimiento familiar.|Publicada en el calendario 2027 del Meduca.
 0601|0601|Día del Niño|NI|C|0|Fecha fija cada 1 de junio.|Juguetes, moda infantil y entretenimiento.|
 0601|0630|Temporada de graduaciones|HN|T|1|Cierre de ciclo en colegios bilingües.|Moda, regalos y celebraciones.|Sin fecha única: cada colegio define la suya.
-0601|0630|Pago del decimocuarto mes|HN|P|0|Salario adicional que se paga durante junio.|Mayor poder de compra.|
+0601|0630|Ingreso extra: 14.º mes|HN|P|0|Los trabajadores reciben un sueldo adicional durante junio.|Los clientes tienen más dinero para gastar: buen momento para promociones.|
 0606|0606|Elecciones federales|MX|F|0|Jornada electoral nacional. Es día de descanso obligatorio.|Prever cambios en horarios y tráfico de tiendas.|
 0607|0607|Día de la Bandera y Batalla de Arica|PE|F|0|Honra la bandera y a los héroes de Arica de 1880.|Campañas patrias.|
 0607|0607|Sagrado Corazón de Jesús|CO|F|0|Feriado religioso que se traslada al lunes.|Fin de semana largo: viajes y consumo.|
-0615|0630|Prima de mitad de año|CO|P|1|Medio salario adicional para los trabajadores formales.|Mayor poder de compra.|El límite legal es el 30 de junio.
-0615|0630|Aguinaldo, primera cuota|AR|P|1|Primera mitad del sueldo anual complementario.|Mayor poder de compra.|El límite legal es el 30 de junio.
+0615|0630|Ingreso extra: prima|CO|P|1|Los trabajadores formales reciben medio sueldo adicional a mitad de año.|Los clientes tienen más dinero para gastar: buen momento para promociones.|El límite legal es el 30 de junio.
+0615|0630|Ingreso extra: aguinaldo|AR|P|1|Los trabajadores reciben la primera mitad de su aguinaldo.|Los clientes tienen más dinero para gastar: buen momento para promociones.|El límite legal es el 30 de junio.
 0615|0629|Graduaciones|DO|T|1|Actos de fin de año escolar.|Moda, regalos y celebraciones.|Estimada con el cierre del año escolar, el 29 de junio.
 0617|0617|Día del Padre|GT SV|C|0|Fecha fija cada 17 de junio.|Regalos, tecnología, moda y restaurantes.|
 0620|0620|Día del Padre|AR CL CO MX PA PE|C|0|Tercer domingo de junio.|Regalos, tecnología, moda y restaurantes.|
@@ -102,8 +102,8 @@
 0712|0715|Cyber Wow de julio|PE|E|1|Segunda edición del año, previa a Fiestas Patrias.|Tecnología, hogar, moda y viajes en línea.|Estimada: en 2026 fue del 13 al 16 de julio.
 0712|0716|Receso escolar de medio año|HN|T|1|Semana libre para estudiantes.|Turismo y entretenimiento familiar.|Estimada: en 2026 fue del 13 al 17 de julio.
 0712|0829|Vacaciones de verano|MX|T|1|Receso entre ciclos escolares.|Turismo, entretenimiento y, hacia agosto, compra escolar.|El cierre depende del calendario 2027-2028 de la SEP, aún sin publicar.
-0715|0715|Pago del Bono 14|GT|P|0|Salario adicional de mitad de año.|Mayor poder de compra.|
-0715|0715|Gratificación de julio|PE|P|1|Sueldo adicional por Fiestas Patrias.|Mayor poder de compra.|Día por validar.
+0715|0715|Ingreso extra: Bono 14|GT|P|0|Los trabajadores reciben un sueldo adicional a mitad de año.|Los clientes tienen más dinero para gastar: buen momento para promociones.|
+0715|0715|Ingreso extra: gratificación|PE|P|1|Los trabajadores reciben un sueldo adicional por Fiestas Patrias.|Los clientes tienen más dinero para gastar: tecnología, hogar y viajes.|Día por validar.
 0715|0731|Back to School|SV|T|1|Compra escolar de colegios con calendario internacional.|Útiles, uniformes y tecnología.|Estimada: quincena previa al inicio de ese ciclo.
 0716|0716|Virgen del Carmen|CL|F|0|Feriado religioso de la patrona de Chile.|Fin de semana largo: descanso y viajes.|
 0719|0719|Día de la Revolución|NI|F|0|Conmemora la revolución de 1979.|Feriado nacional: descanso y consumo familiar.|
@@ -124,7 +124,7 @@
 0813|0813|Día del Maíz|GT|C|0|Reconoce el maíz como patrimonio cultural del país.|Gastronomía y tradiciones.|
 0815|0815|Virgen de la Asunción|CL GT|F|0|Feriado religioso. En Guatemala aplica solo en la capital.|Descanso y consumo familiar.|
 0815|0815|Día del Niño|AR PE|C|0|Tercer domingo de agosto.|Juguetes, moda infantil y entretenimiento.|
-0815|0815|Décimo, segunda partida|PA|P|0|Segundo pago del decimotercer mes de salario.|Mayor poder de compra.|
+0815|0815|Ingreso extra: décimo|PA|P|0|Los trabajadores reciben la segunda de las tres partes de su decimotercer mes.|Los clientes tienen más dinero para gastar: buen momento para promociones.|
 0816|0816|Paso a la Inmortalidad de San Martín|AR|F|0|Honra al libertador. El feriado del 17 de agosto pasa al lunes.|Fin de semana largo junto al Día del Niño.|
 0816|0816|Día de la Restauración|DO|F|0|Recuerda el inicio de la guerra de Restauración de 1863.|Celebración patria.|
 0816|0816|Asunción de la Virgen|CO|F|0|El feriado del 15 de agosto pasa al lunes.|Fin de semana largo: viajes y consumo.|
@@ -133,7 +133,7 @@
 0830|0830|Santa Rosa de Lima|PE|F|0|Feriado religioso de la patrona de Lima.|Descanso y consumo familiar.|
 0830|0903|Receso escolar, segundo trimestre|PA|T|1|Semana libre para estudiantes al cierre del segundo trimestre.|Turismo y entretenimiento familiar.|Publicada en el calendario 2027 del Meduca.
 0830|0830|Regreso a clases|MX|T|1|Inicio del ciclo escolar 2027-2028.|Útiles, uniformes, calzado y mochilas. La compra se concentra en julio y agosto.|Estimada: en 2026 inició el 31 de agosto.
-0901|0916|Aguinaldo de Fiestas Patrias|CL|P|1|Bono de septiembre para pensionados y sector público; muchas empresas también lo dan.|Mayor poder de compra: alimentos, bebidas y vestuario.|Estimada: en 2026 el sector público pagó el 16 de septiembre.
+0901|0916|Ingreso extra: aguinaldo|CL|P|1|Pensionados y sector público reciben un bono por Fiestas Patrias; muchas empresas también lo dan.|Los clientes tienen más dinero para gastar: alimentos, bebidas y vestuario.|Estimada: en 2026 el sector público pagó el 16 de septiembre.
 0910|0910|Día del Niño|HN|C|0|Fecha fija cada 10 de septiembre.|Juguetes, moda infantil y entretenimiento.|
 0914|0915|Independencia|NI|F|0|Batalla de San Jacinto el 14 e independencia el 15.|Campañas patrias.|
 0914|0915|Shopping Day Multiplaza|SV|E|1|Dos días de descuentos en el centro comercial.|Promociones en centro comercial.|Estimada: una edición anterior fue el 14 y 15 de septiembre.
@@ -192,24 +192,24 @@
 1128|1128|Fiestas Patrias, independencia de España|PA|F|0|Recuerda la independencia de 1821.|Campañas patrias.|
 1129|1129|Cyber Monday|DO GT HN MX PA PE SV|E|0|Lunes de ofertas en línea que cierra el fin de semana de Black Friday.|Promociones en línea.|
 1129|1203|Cyber Week de retailers|DO HN NI SV|E|1|Cada cadena lanza su propia campaña en línea.|Promociones en línea por cadena.|Estimada: semana de Cyber Monday; no hay fecha nacional.
-1201|1220|Prima de fin de año|CO|P|1|Medio salario adicional para los trabajadores formales.|Mayor poder de compra navideño.|El límite legal es el 20 de diciembre.
-1201|1215|Aguinaldo, primera parte|GT|P|1|Salario adicional de fin de año; el resto suele pagarse en enero.|Mayor poder de compra navideño.|El plazo legal es la primera quincena de diciembre.
-1201|1220|Pago del decimotercer mes|HN|P|0|Aguinaldo que se paga antes de Navidad.|Mayor poder de compra navideño.|
-1201|1210|Aguinaldo|NI|P|1|Decimotercer mes de salario.|Mayor poder de compra navideño.|El plazo legal son los primeros diez días de diciembre.
-1201|1220|Regalía pascual (doble sueldo)|DO|P|1|Salario adicional de fin de año.|Mayor poder de compra navideño.|El límite de pago es el 20 de diciembre.
-1201|1218|Aguinaldo, segunda cuota|AR|P|1|Segunda mitad del sueldo anual complementario.|Mayor poder de compra navideño.|El límite legal es el 18 de diciembre.
-1201|1223|Aguinaldo de Navidad|CL|P|1|Bono para pensionados y sector público; muchas empresas también lo dan.|Mayor poder de compra navideño.|Estimada: en 2026 se pagó antes del 24 de diciembre.
-1201|1219|Pago de aguinaldo|MX|P|1|Salario adicional de fin de año, de al menos 15 días.|Mayor poder de compra navideño.|La ley pide pagarlo antes del 20 de diciembre.
+1201|1220|Ingreso extra: prima|CO|P|1|Los trabajadores formales reciben medio sueldo adicional a fin de año.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|El límite legal es el 20 de diciembre.
+1201|1215|Ingreso extra: aguinaldo|GT|P|1|Los trabajadores reciben la primera parte de su aguinaldo; el resto suele llegar en enero.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|El plazo legal es la primera quincena de diciembre.
+1201|1220|Ingreso extra: aguinaldo|HN|P|0|Los trabajadores reciben un sueldo adicional, el decimotercer mes, antes de Navidad.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|
+1201|1210|Ingreso extra: aguinaldo|NI|P|1|Los trabajadores reciben un sueldo adicional, el decimotercer mes.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|El plazo legal son los primeros diez días de diciembre.
+1201|1220|Ingreso extra: doble sueldo|DO|P|1|Los trabajadores reciben la regalía pascual, un sueldo adicional de fin de año.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|El límite de pago es el 20 de diciembre.
+1201|1218|Ingreso extra: aguinaldo|AR|P|1|Los trabajadores reciben la segunda mitad de su aguinaldo.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|El límite legal es el 18 de diciembre.
+1201|1223|Ingreso extra: aguinaldo|CL|P|1|Pensionados y sector público reciben un bono de Navidad; muchas empresas también lo dan.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|Estimada: en 2026 se pagó antes del 24 de diciembre.
+1201|1219|Ingreso extra: aguinaldo|MX|P|1|Los trabajadores reciben al menos 15 días de sueldo adicional.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|La ley pide pagarlo antes del 20 de diciembre.
 1203|1203|Día de la Secretaria|CL|C|0|Reconoce el trabajo secretarial en las empresas.|Regalos corporativos.|
 1207|1207|Purísima|NI|C|0|Las familias rezan y reparten dulces en honor a la Virgen.|Dulces, tradiciones y decoración.|
 1208|1208|Inmaculada Concepción|AR CL CO NI PE|F|0|Feriado religioso que marca el inicio de la Navidad.|Navidad y decoración.|
 1208|1208|Día de la Madre|PA|C|0|Fecha fija y feriado nacional en Panamá.|Regalos, belleza, moda y restaurantes.|
 1209|1209|Batalla de Ayacucho|PE|F|0|Recuerda la batalla que selló la independencia en 1824.|Feriado nacional: descanso y compras navideñas.|
-1212|1220|Pago de aguinaldo|SV|P|1|Salario adicional de fin de año.|Mayor poder de compra navideño.|Fecha de pago por validar.
+1212|1220|Ingreso extra: aguinaldo|SV|P|1|Los trabajadores reciben un dinero adicional de fin de año.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|Fecha de pago por validar.
 1212|1212|Virgen de Guadalupe|MX|F|0|Peregrinaciones y reuniones en todo el país. No es descanso obligatorio.|Flores, alimentos y bebidas.|
 1213|1217|Graduaciones|PA|T|1|Balance final y actos de graduación.|Moda, regalos y celebraciones.|Publicada en el calendario 2027 del Meduca.
-1215|1215|Décimo, tercera partida|PA|P|0|Último pago del decimotercer mes de salario.|Mayor poder de compra navideño.|
-1215|1215|Gratificación de Navidad|PE|P|1|Sueldo adicional de fin de año.|Mayor poder de compra navideño.|Día por validar.
+1215|1215|Ingreso extra: décimo|PA|P|0|Los trabajadores reciben la última de las tres partes de su decimotercer mes.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|
+1215|1215|Ingreso extra: gratificación|PE|P|1|Los trabajadores reciben un sueldo adicional por Navidad.|Los clientes tienen más dinero para gastar: regalos y compras navideñas.|Día por validar.
 1216|1224|Posadas|MX|T|0|Nueve días de reuniones previas a la Navidad.|Piñatas, dulces, ponche y alimentos para compartir.|
 1224|1224|Nochebuena|CO|F|0|Cena familiar y entrega de regalos.|Alto consumo y compras de último minuto.|
 1224|1225|Navidad|AR CL DO GT HN MX NI PE SV|F|0|Nochebuena y Navidad: la temporada de mayor consumo del año.|Regalos, alimentos y compras de último minuto.|
